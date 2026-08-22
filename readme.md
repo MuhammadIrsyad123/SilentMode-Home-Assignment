@@ -50,7 +50,7 @@ Once the trigger is fired, look closely at your running terminal windows:
 1. **The Client Terminal** will immediately log: `Browser trigger detected! Streaming 100MB file straight to server...`
 2. **The Server Terminal** will log the incoming payload chunks and print a success message with the exact number of bytes safely recorded to disk.
 
- **File Destination:** Navigate into your local `server/` workspace directory. You will find a freshly generated binary file named:
+ **File Destination:** Navigate into `./server/download` workspace directory. You will find a freshly generated binary file named:
 ```text
 downloaded_Irsyad01.bin
 ```
