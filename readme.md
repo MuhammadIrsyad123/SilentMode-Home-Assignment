@@ -27,7 +27,7 @@ client.exe
 
 To trigger the on-demand download process, you can use either a standard Web Browser or a Command-Line Interface (CLI). 
 
-> 📌 **Note on Identification:** The pre-configured client ID for this build is **`Irsyad01`**. The download trigger must target this exact ID; using any other identifier will result in a client-offline error.
+> 📌 **Note on Identification:** The pre-configured client ID for this build is **`Irsyad01`**. The download trigger must target this exact ID; using any other identifier will return error message.
 
 ### Option A: Trigger via Web Browser API Call
 Open your web browser of choice, paste the following link directly into your address bar, and hit **Enter**:
